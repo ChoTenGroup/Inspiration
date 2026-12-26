@@ -13,7 +13,7 @@
 你甚至可以做一个神秘小工具塞到这个项目里面  
 
 ### 你不应该
-往项目里面传过大的文件，[**尤其是长达一个小时的mj宇宙视频**](https://www.bilibili.com/video/BV1Pc1uzYEDv/?share_source=copy_web&vd_source=d76ec42ff8f2c09a99a2781fc3f7f9e1)
+往项目里面传过大的文件，**尤其是[长达一个小时的mj宇宙视频](https://www.bilibili.com/video/BV1Pc1uzYEDv/?share_source=copy_web&vd_source=d76ec42ff8f2c09a99a2781fc3f7f9e1)**
 
 ### 我建议你
 **使用.md格式进行编写**  
