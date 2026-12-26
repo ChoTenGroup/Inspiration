@@ -22,5 +22,5 @@
 为你不知道从哪里收集来的各种东西分类一下
 
 ## 哦对了
-本仓库采用了来自**https://github.com/the-shop/mitnc?tab=readme-ov-file**的MITNC-1.1协议
+本仓库采用了来自https://github.com/the-shop/mitnc?tab=readme-ov-file的MITNC-1.1协议
 意思是本仓库除了某些将公共知识占为己有，并且反过来限制公众使用这些公共知识训练出来的模型的AI公司以外谁都可以爱咋几把用就咋几把用
