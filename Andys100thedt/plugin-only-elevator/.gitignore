@@ -1,0 +1,10 @@
+# Local development only. No game assets, server jars, worlds or player data in Git.
+/.gradle/
+/build/
+/.local/
+/run/
+/out/
+/.idea/
+*.iml
+__pycache__/
+*.pyc

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>F 号悬吊台 · 井道纵剖面</title>
+<style>
+:root{
+ --paper:#f6f5ee;--ink:#1d3331;--muted:#52635d;--rule:#cbd2c8;--panel:#e7ebe3;--shelf:#b8c5bb;
+ --one:#006f66;--two:#ab441f;--walk:#6654aa;--ram:#2f6399;--open:#167362;--halt:#a33f24;
+}
+@media(prefers-color-scheme:dark){
+ :root{--paper:#121e1e;--ink:#edece3;--muted:#b0beb9;--rule:#384c49;--panel:#203230;--shelf:#51655d;
+ --one:#5ce0c0;--two:#ffab76;--walk:#c7b3ff;--ram:#90c5ff;--open:#71debf;--halt:#ff9e7d}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1080px;margin:auto;padding:26px clamp(14px,4vw,46px) 28px}
+header,footer,.title,.controls,nav,.line,.time,.marks{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,footer,.title,.line,.controls{justify-content:space-between}
+header,footer{font-size:13px;color:var(--muted);padding:12px 0}
+header{border-top:3px solid var(--ink)}
+header span{font-weight:600;letter-spacing:.08em}
+a{color:inherit;text-underline-offset:4px}
+h1{font-size:clamp(23px,3.8vw,33px);line-height:1.28;margin:0}
+.title{margin:4px 0 16px}
+button,select{background:transparent;color:inherit;font:inherit;border:1px solid var(--rule);border-radius:5px;padding:6px 12px;min-height:40px;cursor:pointer}
+option{background:var(--paper);color:var(--ink)}
+button:hover,select:hover{background:var(--panel)}
+button[aria-pressed=true],#play{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+button:disabled{opacity:.42;cursor:default}
+.scene{display:grid;grid-template-columns:minmax(0,1fr) 216px;gap:22px;border-block:1px solid var(--rule)}
+figure{margin:0;min-width:0;padding:14px 0 4px}
+svg{display:block;width:100%;overflow:visible}
+svg text{font:12px system-ui,"Microsoft YaHei",sans-serif;fill:var(--muted)}
+aside{padding:18px 0 12px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+h2{font-size:19px;margin:0}
+p,details,figcaption{font-size:13px;color:var(--muted);margin:0}
+summary{cursor:pointer}
+details{margin-top:16px}
+details p{margin:6px 0 0}
+.metrics{border-top:1px solid var(--rule);padding-top:8px;display:grid;gap:6px}
+.line{font-size:14px;min-height:24px}
+.line span{white-space:nowrap}
+.line i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px;background:currentColor}
+code,output,.number{font:14px/1.5 Consolas,monospace;font-variant-numeric:tabular-nums}
+#deck{font-size:20px}
+.time{flex-wrap:nowrap;gap:12px;padding:14px 0 10px}
+.time input{flex:1;min-width:42px;width:0;height:36px;accent-color:var(--one)}
+output{white-space:nowrap}
+.marks{gap:6px}
+.marks button,select{font-size:13px;padding:4px 9px;min-height:34px}
+footer{margin-top:20px;border-top:1px solid var(--rule)}
+footer code{font-size:12px}
+.hint{margin:12px 0 0;min-height:24px;color:var(--ink);font-size:14px}
+@media(max-width:800px){
+ .scene{display:block}.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 18px}
+ aside{padding:8px 0 14px;gap:6px}aside h2{font-size:16px}
+ .state{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+}
+@media(max-width:515px){
+ main{padding-block:14px}.metrics{gap:5px 12px}.line{gap:2px;flex-wrap:wrap}.line,code,output,.number{font-size:12px}
+ .title{margin-bottom:10px}.time{gap:6px}.marks button,select,button{padding:5px 8px;font-size:13px}
+ .time #play{min-width:50px}nav{gap:6px}#deck{font-size:16px}
+ footer{margin-top:14px}.hint{min-height:46px}.line i{margin-right:4px;width:8px;height:8px}
+}
+@media(pointer:coarse){button,select,.marks button{min-height:44px}}
+</style>
+<main>
+<header><span>第三卷扬试验间　/　F</span><a href="replay.html">A–E 双人记录 ↗</a></header>
+<div class="title"><h1>从升降台底下穿过</h1>
+<nav aria-label="行程"><button id="ascend" aria-pressed="true">上行 · 横穿</button><button id="descend" aria-pressed="false">下行 · 封闭</button></nav>
+</div>
+<section class="scene">
+<figure>
+<svg id="section" role="img" aria-label="两名乘客随平台升降，地坪行人从西向东经过下方"></svg>
+<figcaption>沿东西方向看井道剖面。蓝色斜线标出承重排，虚线框是待接手的下排。</figcaption>
+</figure>
+<aside>
+ <div class="state"><h2 id="signal"></h2><p id="phase"></p></div>
+ <div class="metrics">
+   <div class="line"><span>台面 Y</span><span class="number" id="deck"></span></div>
+   <div class="line"><span>动态支撑</span><span id="shells"></span></div>
+   <div class="line"><span style="color:var(--one)"><i></i>乘客 1</span><span class="number" id="one"></span></div>
+   <div class="line"><span style="color:var(--two)"><i></i>乘客 2</span><span class="number" id="two"></span></div>
+   <div class="line"><span style="color:var(--walk)"><i></i>行人 X</span><span class="number" id="x"></span></div>
+   <div class="line"><span style="color:var(--walk)"><i></i>行人 Y</span><span class="number" id="y"></span></div>
+ </div>
+ <p>两名原版乘客。乘客 2 拒收资源包，往返延迟另加 250 毫秒。行人由 Observer 操作。</p>
+</aside>
+</section>
+<div class="time">
+ <button id="play">播放</button><input id="tick" type="range" min="0" max="219" value="150" aria-label="运动开始后的刻数">
+ <output for="tick" id="elapsed"></output>
+</div>
+<div class="controls">
+ <div class="marks" id="marks" aria-label="跳到事件"></div>
+ <label>速度 <select id="rate"><option value="1">1 ×</option><option value=".5" selected>½ ×</option><option value=".25">¼ ×</option></select></label>
+</div>
+<p class="hint" id="hint" aria-live="polite"></p>
+<details>
+<summary>数据与读图方式</summary>
+<p>每一帧都来自同一服务端刻，坐标以格为单位。人物按 X 和脚底 Y 绘制，不显示前后方向的 Z 差异。台面跟随实际碰撞面，准备下行时按仍在支撑的顶层半砖绘制。人物图形、钢缆和格栅为示意。</p>
+<p>横穿许可打开时，侧门有两格净高。行人走到东边后又走回台下，发出下行请求。平台等他从西侧离开才下行。这里分开回放两趟运行段和开门时刻，停站等待过程见实机录像。下行记录起点是人已离开、两侧已封闭的时刻。</p>
+<p>拖动滑块或用方向键逐刻查看。以每秒 20 刻计算时长，速度选项只影响回放。</p>
+</details>
+<footer><span>本趟来源　<code id="file"></code></span><nav><a href="evidence/gantry.zip">原始记录</a><a href="gantry.md">试验说明</a></nav></footer>
+</main>
+<script src="evidence/crossing.js"></script>
+<script src="crossing.js"></script>
+</html>

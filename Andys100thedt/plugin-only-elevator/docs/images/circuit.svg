@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="421" viewBox="0 0 1110 421" role="img" aria-labelledby="title description">
+  <title id="title">第三卷扬试验间的检修路线</title>
+  <desc id="description">从大厅向西走到停用的旧井，经轿厢和两段梯子上桥。向东走到 E 台，去穿墙的阀室恢复供油。回到上层站台，乘 E 回地坪，再走回大厅。</desc>
+  <defs>
+    <style>
+      text{font:17px "Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#173737}
+      .strong{font-size:23px;font-weight:700}
+      .quiet{font-size:15px;fill:#536562}
+      .id{font:bold 23px Consolas,monospace;text-anchor:middle;fill:#415756}
+      .bridge{font-size:15px;fill:#845024}
+      .walk{fill:none;stroke-width:4.5;stroke-linejoin:round;stroke-linecap:round}
+      .label{font-weight:600;text-anchor:middle}
+    </style>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse" x="0" y="8">
+      <path d="M0 14V0H14" fill="none" stroke="#d4d9d2" stroke-width=".8"/>
+    </pattern>
+    <pattern id="rungs" width="14" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 0H14" stroke="#829492" stroke-width="2"/>
+    </pattern>
+    <g id="cabin">
+      <path d="M-21 35H-35V-35H35V35H21V-21H-21Z" fill="#728381"/>
+      <path d="M-21 -21H21V21H-21Z" fill="#d5ddda"/>
+      <path d="M-21 35H21" stroke="#728381" stroke-dasharray="4 3" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect width="1110" height="421" rx="8" fill="#f8f6ef"/>
+  <text x="42" y="47" class="strong">检修路线</text>
+  <text x="165" y="47" class="quiet">第三卷扬试验间　/　俯视</text>
+  <g transform="translate(480 41)">
+    <path d="M0 0H32" class="walk" stroke="#086f71"/>
+    <text x="45" y="6">地坪 Y64</text>
+    <path d="M166 0H198" class="walk" stroke="#b6551c"/>
+    <text x="210" y="6">检修桥 Y68.5–69</text>
+    <path d="M394 0H426" class="walk" stroke="#7051a3" stroke-dasharray="3 7"/>
+    <text x="440" y="6">爬梯与乘梯</text>
+  </g>
+  <!-- Coordinates in the hall. X = 490 + 14x, Y = 176 + 14z. -->
+  <path d="M42 92H938V190H1064V288H938V372H42Z" fill="#c0c7c1" stroke="#6b7b76" stroke-width="1.5"/>
+  <path d="M56 106H924V218H952V204H1050V274H952V260H924V358H56Z" fill="#f0f1eb"/>
+  <rect x="56" y="106" width="868" height="252" fill="url(#grid)"/>
+  <path d="M56 218H952V204H1050V274H952V260H924V274H56Z" fill="#f3e3c3"/>
+  <path d="M350 218V274" stroke="#ae8859" stroke-dasharray="4 3" stroke-width="2"/>
+  <path d="M56 274H924" stroke="#bea47e" stroke-width="2"/>
+  <path d="M112 148H196V218H168V176H112Z" fill="#f3e3c3" stroke="#ab8b60"/>
+  <path d="M105 162V218M161 162V218" stroke="#728381" stroke-width="11"/>
+  <rect x="112" y="176" width="42" height="42" fill="#d2c7af" stroke="#a78b63"/>
+  <path d="M126 218H140V232H126ZM126 176H140V190H126Z" fill="url(#rungs)" stroke="#768584"/>
+  <text x="133" y="135" class="label">停用旧井</text>
+  <use href="#cabin" x="287" y="183"/><use href="#cabin" x="427" y="183"/>
+  <use href="#cabin" x="567" y="183"/><use href="#cabin" x="707" y="183"/>
+  <g class="label">
+    <text x="287" y="135">封闭货梯</text>
+    <text x="427" y="135">导轨吊笼</text>
+    <text x="567" y="135">步进平台</text>
+    <text x="707" y="135">悬浮平台</text>
+    <text x="847" y="135">液压台</text>
+  </g>
+  <text x="287" y="190" class="id">A</text><text x="427" y="190" class="id">B</text>
+  <text x="567" y="190" class="id">C</text><text x="707" y="190" class="id">D</text>
+  <path d="M756 190H798V218H756Z" fill="#d2c7af"/>
+  <rect x="770" y="218" width="14" height="14" fill="url(#rungs)" stroke="#768584"/>
+  <text x="777" y="178" class="quiet" text-anchor="middle">东梯</text>
+  <rect x="826" y="162" width="42" height="42" fill="#b9ddcf" stroke="#417a6e" stroke-width="2"/>
+  <path d="M812 211H826M868 211H882" stroke="#728381" stroke-width="14"/>
+  <text x="837" y="190" class="id">E</text>
+  <text x="999" y="177" class="label">供油阀室</text>
+  <path d="M1029 204V274" stroke="#8c9f96" stroke-width="12"/>
+  <circle cx="1018" cy="239" r="8" fill="none" stroke="#b5472e" stroke-width="4"/>
+  <path d="M1010 239H1026M1018 231V247" stroke="#b5472e" stroke-width="2"/>
+  <text x="248" y="267" class="bridge">西段  +5</text>
+  <text x="389" y="267" class="bridge">东段  +4.5</text>
+  <text x="497" y="315" class="label">大厅</text>
+  <g id="trace" class="walk">
+    <path id="out" stroke="#086f71" d="M497.0 337.0L132.0 315.9L133.0 224.8"/>
+    <path id="climb" stroke="#7051a3" stroke-dasharray="3 7" d="M133.0 224.8L133.0 182.8"/>
+    <path id="upper" stroke="#b6551c" d="M133.0 182.8L133.0 169.4L175.3 169.0L175.0 244.5L873.5 248.1L972.8 239.1L876.5 248.0L855.5 245.9L856.4 182.5"/>
+    <path id="home" stroke="#086f71" d="M856.4 182.5L856.4 252.0L497.7 336.8"/>
+  </g>
+  <g id="directions"><path d="M8 0L-6 7V-7Z" transform="translate(314.5 326.5) rotate(-176.7)" fill="#086f71"/><path d="M8 0L-6 7V-7Z" transform="translate(314.7 245.2) rotate(0.3)" fill="#b6551c"/><path d="M8 0L-6 7V-7Z" transform="translate(698.9 247.2) rotate(0.3)" fill="#b6551c"/><path d="M8 0L-6 7V-7Z" transform="translate(904.8 245.3) rotate(-5.2)" fill="#b6551c"/><path d="M8 0L-6 7V-7Z" transform="translate(942.5 241.9) rotate(174.7)" fill="#b6551c"/><path d="M8 0L-6 7V-7Z" transform="translate(677.0 294.4) rotate(166.7)" fill="#086f71"/></g>
+  <circle cx="497" cy="337" r="7" stroke="#086f71" fill="#f8f6ef" stroke-width="4"/>
+  <circle cx="856" cy="183" r="8.5" fill="#7051a3"/>
+  <path d="M856 178V188M852 184L856 188L860 184" stroke="#fff" stroke-width="1.8" fill="none"/>
+  <g transform="translate(999 111)">
+    <path d="M0 -21L-9 5L0 0L9 5Z" fill="#324f4d"/>
+    <text x="0" y="26" text-anchor="middle" class="quiet">北</text>
+  </g>
+  <g transform="translate(969 335)">
+    <path d="M0 -6V0H70V-6" fill="none" stroke="#536562" stroke-width="2"/>
+    <text x="35" y="22" text-anchor="middle" class="quiet">5 格</text>
+  </g>
+  <text x="42" y="402" class="quiet">线路取自检修员的实测脚底坐标，按 X、Z 等比例投影。相同的平面位置可以有不同的通行高度。</text>
+</svg>

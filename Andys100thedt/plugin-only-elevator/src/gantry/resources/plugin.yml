@@ -1,0 +1,10 @@
+name: GantryLab
+main: top.choten.inspiration.gantry.GantryLab
+version: '0.1.0'
+api-version: '26.2'
+depend: [LiftLab]
+description: Optional 3x3 wire hoist and interlocked crossing in the local LiftLab
+commands:
+  gantry:
+    description: F 号悬吊台与交叉通道
+    usage: /gantry [0|1|west|east|call|ride|status]

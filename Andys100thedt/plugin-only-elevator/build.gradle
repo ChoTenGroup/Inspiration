@@ -1,0 +1,74 @@
+plugins {
+    id 'java'
+}
+
+group = 'top.choten.inspiration'
+version = '0.2.1'
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(25)
+}
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+}
+
+def api = '26.2.build.133-stable'
+def libraries = file('run/libraries')
+dependencies {
+    // Paperclip extracts these exact dependencies for the local lab. No implementation classes.
+    if (new File(libraries, "io/papermc/paper/paper-api/$api/paper-api-" + api + ".jar").isFile()) {
+        compileOnly fileTree(libraries) { include '**/*.jar'; exclude '**/*_r*.jar' }
+    } else {
+        compileOnly "io.papermc.paper:paper-api:$api"
+    }
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.13.4'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.13.4'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 25
+    options.compilerArgs += ['-Xlint:deprecation', '-Xlint:unchecked']
+}
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+
+def packZip = tasks.register('packZip', Zip) {
+    from 'pack'
+    archiveFileName = 'lift-lab-26.2.zip'
+    destinationDirectory = layout.buildDirectory.dir('distributions')
+}
+def pluginVersion = version.toString()
+processResources {
+    inputs.property('pluginVersion', pluginVersion)
+    from packZip
+    filesMatching('plugin.yml') { expand version: pluginVersion }
+}
+jar { archiveFileName = 'LiftLab.jar' }
+test { useJUnitPlatform() }
+
+// Separate optional annex. No classes or descriptors are added to the measured A–E plugin.
+sourceSets {
+    gantry
+    multi
+    test {
+        compileClasspath += gantry.output + multi.output
+        runtimeClasspath += gantry.output + multi.output
+    }
+}
+configurations.gantryCompileOnly.extendsFrom configurations.compileOnly
+configurations.multiCompileOnly.extendsFrom configurations.compileOnly
+def gantryJar = tasks.register('gantryJar', Jar) {
+    from sourceSets.gantry.output
+    archiveFileName = 'GantryLab.jar'
+}
+def multiStopJar = tasks.register('multiStopJar', Jar) {
+    from sourceSets.multi.output
+    archiveFileName = 'MultiStopLab.jar'
+}
+assemble.dependsOn gantryJar
+assemble.dependsOn multiStopJar

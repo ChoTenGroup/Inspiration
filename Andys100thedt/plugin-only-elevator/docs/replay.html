@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>试验间 · 双人乘梯记录</title>
+<style>
+:root {
+  --bg:#f5f4ee; --ink:#152f31; --sub:#526462; --line:#ccd4cd; --plate:#e5ebe5;
+  --p1:#006f66; --p2:#ab441f; --cargo:#6750a4; --ram:#5c6918; --deck:#748182; --backing:#275c96;
+}
+@media(prefers-color-scheme:dark){
+  :root {--bg:#101b1c; --ink:#edece3; --sub:#acbbb7; --line:#354847; --plate:#213332;
+    --p1:#5ce0c0; --p2:#ffab76; --cargo:#c7b3ff; --ram:#c5d96d; --deck:#97a3a1; --backing:#77b6fa}
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1024px;margin:auto;padding:30px clamp(15px,4vw,48px) 36px}
+header,.row,nav,.panel,footer,.legend,.scrub{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+header,footer,.row{justify-content:space-between}
+header,footer{color:var(--sub);font-size:13px}
+header{border-top:3px solid var(--ink);padding:15px 0 5px}
+.eyebrow{letter-spacing:.15em;font:600 13px monospace}
+h1{font-weight:650;font-size:clamp(23px,4vw,33px);letter-spacing:.02em;line-height:1.25;margin:12px 0 18px}
+h2,p{margin:0}
+h2{font-weight:620;font-size:17px}
+p{color:var(--sub);font-size:14px}
+button,select{font:inherit;color:inherit;background:transparent;min-height:40px;padding:6px 12px;border-radius:5px;border:1px solid var(--line);cursor:pointer}
+button:hover,select:hover{background:var(--plate)}
+button[aria-pressed=true],#play{color:var(--bg);background:var(--ink);border-color:var(--ink)}
+option{background:var(--bg);color:var(--ink)}
+nav{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+nav button{text-align:left;display:flex;align-items:center;gap:9px;padding:10px 11px}
+nav b{font:650 19px monospace}
+.panel{margin:16px 0;justify-content:space-between}
+.panel label{white-space:nowrap}
+.panel .row{justify-content:flex-start}
+.side .operation{display:none}
+.legend{gap:8px 18px;margin:8px 0}
+.legend button{border:0;display:flex;align-items:center;gap:6px;min-height:35px;background:none;color:var(--ink);font-size:13px;padding:4px 0}
+.legend button[aria-pressed=false]{opacity:.58;text-decoration:line-through}
+.legend svg{display:block}
+.keys{gap:0 12px;margin-bottom:4px}
+.jump{padding:4px 8px;font-size:13px;min-height:34px}
+@media(pointer:coarse){.jump,.legend button{min-height:44px}}
+#chart{min-width:0;touch-action:pan-y;user-select:none;cursor:crosshair}
+#chart svg{display:block;max-width:100%;overflow:visible}
+svg text{font-family:inherit;font-size:12px;fill:var(--sub)}
+.scrub{flex-wrap:nowrap;padding:10px 0}
+.scrub input{flex:1;width:0;min-width:36px;accent-color:var(--p1);height:36px}
+#play{min-width:66px}
+output,code,.m{font:14px/1.4 Consolas,monospace}
+output{text-align:right;white-space:nowrap}
+.m{color:var(--sub)}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0 16px}
+th,td{padding:8px 5px;border-bottom:1px solid var(--line);text-align:right}
+th{text-align:right;color:var(--sub);font-size:12px;font-weight:500}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+td{font-variant-numeric:tabular-nums}
+footer{padding:14px 0 0;margin-top:20px;border-top:1px solid var(--line)}
+a{color:inherit;text-underline-offset:4px}
+aside{margin-top:13px}
+#detail{min-height:22px}
+[hidden]{display:none!important}
+@media(max-width:660px){
+  main{padding-top:15px}.panel,.row{gap:6px}nav button{flex-direction:column;gap:2px;padding:8px 1px;font-size:12px}
+  nav b{font-size:16px}.panel label{font-size:13px}.legend{gap:3px 13px}select,button{min-height:42px;font-size:14px;padding:5px 9px}
+  .optional,.desktop{display:none}table{font-size:13px}th,td{padding:6px 3px}output,code,.m{font-size:12px}
+}
+@media(max-width:390px){.scrub{gap:6px}#play{min-width:52px}.legend button{font-size:12px}nav button{font-size:11px}.panel{align-items:start}}
+</style>
+<main>
+  <header><span class="eyebrow">L3 &nbsp; / &nbsp; 第三卷扬试验间</span><span>Paper 26.2 &nbsp; · &nbsp; 2 位原版乘客</span></header>
+  <h1>两位乘客，五种升降方式</h1>
+  <nav aria-label="选择升降方式" id="bays">
+    <button data-bay="A"><b>A</b>封闭货梯</button>
+    <button data-bay="B"><b>B</b>导轨吊笼</button>
+    <button data-bay="C"><b>C</b>步进平台</button>
+    <button data-bay="D"><b>D</b>悬浮平台</button>
+    <button data-bay="E"><b>E</b>液压平台</button>
+  </nav>
+  <div class="panel">
+    <div class="row">
+      <label>行程 <select id="from"><option value="0">上行</option><option value="1">下行</option></select></label>
+      <label id="gear">档位 <select id="speed"><option value="">常速</option><option value="slow">慢速</option><option value="pulse">间歇</option></select></label>
+      <label>记录 <select id="scenario">
+        <optgroup label="服务端">
+        <option value="stock">两人直连 · 第 1 轮</option>
+        <option value="stock-round2">两人直连 · 第 2 轮</option>
+        <option value="stock-round3">两人直连 · 第 3 轮</option>
+        <option value="stock-120ms" selected>乘客 2 加 120 ms</option>
+        <option value="stock-250ms">乘客 2 加 250 ms</option>
+        <option value="mixed">乘客 2 拒收资源包</option>
+        </optgroup>
+        <optgroup label="E 台 · 第三人视角" id="side-options">
+          <option value="side0">旁观 · 两人直连</option>
+          <option value="side250">旁观 · 乘客 2 加 250 ms</option>
+        </optgroup>
+      </select></label>
+    </div>
+    <label>纵轴 <select id="view"><option value="height">世界标高 Y</option><option value="gap">高度差</option></select></label>
+  </div>
+  <div class="row"><h2 id="heading"></h2><span class="m" id="phase"></span></div>
+  <div class="row keys">
+    <div class="legend" id="legend" aria-label="显示或隐藏轨迹"></div>
+    <div class="row">
+      <button class="jump" id="transfer" type="button" hidden></button>
+      <button class="jump" id="peak" type="button" hidden></button>
+    </div>
+  </div>
+  <div id="chart" aria-label="从发车到平层的逐刻轨迹"></div>
+  <div class="scrub">
+    <button type="button" id="play">播放</button>
+    <input id="tick" type="range" aria-label="行程刻数" min="0" max="84" value="24">
+    <output for="tick" id="elapsed"></output>
+  </div>
+  <p id="detail" aria-live="polite"></p>
+  <table>
+    <thead><tr><th>对象</th><th>脚底 Y</th><th>高度差</th><th class="operation">传送</th><th class="operation">脉冲</th><th class="operation optional">骑乘刻数</th><th class="operation optional">最高延迟</th></tr></thead>
+    <tbody id="readings"></tbody>
+  </table>
+  <aside>
+    <p id="note"></p>
+    <p>拖动时间轴或点选曲线区域查看一刻，点图例可隐藏重叠轨迹。<span class="operation">高度差为脚底减去同刻目标，包含报文和采样延迟。传送与脉冲累计到所选时刻。<span class="optional">骑乘刻数和最高延迟统计整趟。</span></span></p>
+  </aside>
+  <footer>
+    <span>当前行程　<code id="source"></code></span>
+    <div class="row"><a href="crossing.html">F 台剖面 ↗</a><a href="evidence/trips.csv">全部行程</a><a href="evidence/traces.zip">原始数据</a></div>
+  </footer>
+  <noscript>请启用 JavaScript，或直接打开 evidence/trips.csv。</noscript>
+</main>
+<script src="evidence/series.js"></script>
+<script src="replay.js"></script>
+</html>

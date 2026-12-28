@@ -1,0 +1,16 @@
+# Keep the wrapper and archived build inputs byte-stable across Git checkouts.
+* text=auto
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+*.cmd text eol=crlf
+*.jar binary
+*.zip binary
+*.png binary
+*.webp binary
+*.yml text eol=lf
+*.mcmeta text eol=lf
+docs/evidence/*.csv text eol=lf
+docs/evidence/*.js text eol=crlf
+docs/evidence/*.json text eol=crlf
+docs/images/*.svg text eol=lf
+pack/**/*.json text eol=crlf

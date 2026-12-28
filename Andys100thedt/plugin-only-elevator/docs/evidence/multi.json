@@ -1,0 +1,1319 @@
+{
+  "multi_sha256": "1929b2ba7043a896382c16457ad1a1ad35a158b07a292acbd65be71a2acebafe",
+  "plugin_sha256": "7a9d98ae988d80ee17ee9978a14d6acd06fe3f46cd7549f2a9b47309d460f32c",
+  "pack_sha1": "7221343ed541399707981260e8cd88e19cb0f01b",
+  "client_sha1": "2dc72797acbc1b63fc16a11c4ac393605f453754",
+  "paper_sha256": "bf1dcf627364f8a631ab15250d240eb5a8e89faaac523b391e1c61367fce9ff1",
+  "multi_zip_sha256": "cad80e0f821c0aff8ae41a32accd04ca6e0788c7fcee7208a96faf4430073721",
+  "pilot_sha256": "73769b03efead63836cf6491741fed0aa35ecf779578e85ab4a655ad1a93622c",
+  "motion_pilot_sha256": "f7881bb2cb2f5a0fb823de7fd97a33a0064795c015cd7db58e40879bf726eb58",
+  "runs": {
+    "multi-half": {
+      "middle": 66.5,
+      "pulse": false,
+      "contacts": {
+        "accepted": 1024,
+        "unchanged": 0
+      },
+      "journeys": 21,
+      "rides": {
+        "LiftTest1": 21,
+        "LiftTest2": 21
+      },
+      "samples": {
+        "LiftTest1": 3464,
+        "LiftTest2": 3464
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.059047,
+        "LiftTest2": 0.338073
+      },
+      "routes": [
+        "M-02-1798438352462.csv",
+        "M-21-1798438365762.csv",
+        "M-10-1798438375161.csv",
+        "M-01-1798438385361.csv",
+        "M-12-1798438394562.csv",
+        "M-20-1798438403962.csv",
+        "M-02-1798438418261.csv",
+        "M-12-1798438432661.csv",
+        "M-20-1798438442062.csv",
+        "M-10-1798438456661.csv",
+        "M-02-1798438466860.csv",
+        "M-21-1798438485360.csv",
+        "M-12-1798438494761.csv",
+        "M-20-1798438504160.csv",
+        "M-01-1798438523660.csv",
+        "M-10-1798438532860.csv",
+        "M-01-1798438546110.csv",
+        "M-12-1798438558410.csv",
+        "M-21-1798438570910.csv",
+        "M-12-1798438587359.csv",
+        "M-20-1798438599860.csv"
+      ],
+      "late": [
+        128,
+        137
+      ],
+      "early": [
+        31,
+        31
+      ]
+    },
+    "multi-integer": {
+      "middle": 66.0,
+      "pulse": false,
+      "contacts": {
+        "accepted": 22,
+        "unchanged": 0
+      },
+      "journeys": 6,
+      "rides": {
+        "LiftTest1": 6,
+        "LiftTest2": 6
+      },
+      "samples": {
+        "LiftTest1": 1002,
+        "LiftTest2": 1002
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.10485,
+        "LiftTest2": 0.338073
+      },
+      "routes": [
+        "M-02-1798438655050.csv",
+        "M-21-1798438668349.csv",
+        "M-10-1798438678550.csv",
+        "M-01-1798438687500.csv",
+        "M-12-1798438695450.csv",
+        "M-20-1798438704649.csv"
+      ]
+    },
+    "multi-half-pulse": {
+      "middle": 66.5,
+      "pulse": true,
+      "contacts": {
+        "accepted": 720,
+        "unchanged": 0
+      },
+      "journeys": 21,
+      "rides": {
+        "LiftTest1": 21,
+        "LiftTest2": 21
+      },
+      "samples": {
+        "LiftTest1": 5552,
+        "LiftTest2": 5552
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.059047,
+        "LiftTest2": 0.338073
+      },
+      "routes": [
+        "M-02-1798438778754.csv",
+        "M-21-1798438808255.csv",
+        "M-10-1798438817654.csv",
+        "M-01-1798438827855.csv",
+        "M-12-1798438846054.csv",
+        "M-20-1798438862654.csv",
+        "M-02-1798438876955.csv",
+        "M-12-1798438900355.csv",
+        "M-20-1798438916955.csv",
+        "M-10-1798438931553.csv",
+        "M-02-1798438941754.csv",
+        "M-21-1798438976453.csv",
+        "M-12-1798438985853.csv",
+        "M-20-1798439002453.csv",
+        "M-01-1798439021953.csv",
+        "M-10-1798439040152.csv",
+        "M-01-1798439053503.csv",
+        "M-12-1798439074852.csv",
+        "M-21-1798439094602.csv",
+        "M-12-1798439111052.csv",
+        "M-20-1798439130752.csv"
+      ],
+      "late": [
+        344,
+        137
+      ],
+      "early": [
+        31,
+        31
+      ]
+    },
+    "multi-integer-pulse": {
+      "middle": 66.0,
+      "pulse": true,
+      "contacts": {
+        "accepted": 10,
+        "unchanged": 0
+      },
+      "journeys": 6,
+      "rides": {
+        "LiftTest1": 6,
+        "LiftTest2": 6
+      },
+      "samples": {
+        "LiftTest1": 1650,
+        "LiftTest2": 1650
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.10485,
+        "LiftTest2": 0.338073
+      },
+      "routes": [
+        "M-02-1798439185666.csv",
+        "M-21-1798439215165.csv",
+        "M-10-1798439225365.csv",
+        "M-01-1798439234316.csv",
+        "M-12-1798439249465.csv",
+        "M-20-1798439267666.csv"
+      ]
+    },
+    "buttons-half": {
+      "middle": 66.5,
+      "pulse": false,
+      "contacts": {
+        "accepted": 11,
+        "unchanged": 0
+      },
+      "journeys": 9,
+      "rides": {
+        "LiftObserver": 6
+      },
+      "samples": {
+        "LiftObserver": 1040
+      },
+      "peak_gaps": {
+        "LiftObserver": 0.059047
+      },
+      "routes": [
+        "M-01-1798439314575.csv",
+        "M-12-1798439329075.csv",
+        "M-21-1798439339325.csv",
+        "M-10-1798439353576.csv",
+        "M-02-1798439364724.csv",
+        "M-20-1798439378924.csv",
+        "M-01-1798439402924.csv",
+        "M-10-1798439419823.csv",
+        "M-02-1798439439123.csv"
+      ],
+      "seen": {}
+    },
+    "buttons-integer": {
+      "middle": 66.0,
+      "pulse": false,
+      "contacts": {
+        "accepted": 10,
+        "unchanged": 0
+      },
+      "journeys": 9,
+      "rides": {
+        "LiftObserver": 6
+      },
+      "samples": {
+        "LiftObserver": 1002
+      },
+      "peak_gaps": {
+        "LiftObserver": 0.101346
+      },
+      "routes": [
+        "M-01-1798439487402.csv",
+        "M-12-1798439501352.csv",
+        "M-21-1798439511402.csv",
+        "M-10-1798439526403.csv",
+        "M-02-1798439536202.csv",
+        "M-20-1798439550353.csv",
+        "M-01-1798439571452.csv",
+        "M-10-1798439587002.csv",
+        "M-02-1798439605103.csv"
+      ],
+      "seen": {}
+    },
+    "pickup": {
+      "middle": 66.5,
+      "pulse": false,
+      "contacts": {
+        "accepted": 31,
+        "unchanged": 3
+      },
+      "journeys": 3,
+      "rides": {
+        "LiftTest1": 3,
+        "LiftTest2": 3,
+        "LiftObserver": 2
+      },
+      "samples": {
+        "LiftTest1": 520,
+        "LiftTest2": 520,
+        "LiftObserver": 382
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.059047,
+        "LiftTest2": 0.338073,
+        "LiftObserver": 0.124325
+      },
+      "routes": [
+        "M-02-1798439689271.csv",
+        "M-12-1798439706670.csv",
+        "M-20-1798439724721.csv"
+      ],
+      "seen": {
+        "remote1": {
+          "samples": 1004,
+          "max_gap": 0.165862,
+          "p95_gap": 0.077754
+        },
+        "remote2": {
+          "samples": 1004,
+          "max_gap": 0.413582,
+          "p95_gap": 0.256973
+        }
+      },
+      "video": "pickup.mp4",
+      "video_sha256": "389e32b42c11bd624115559c4d3e32d02b4d692613311eba4d17d5146e3f10c9",
+      "captured": 990,
+      "frames": 1334,
+      "chapters": {
+        "stairs": 0.15,
+        "west": 8.4,
+        "call": 11.85,
+        "accepted": 13.35,
+        "middle": 19.2,
+        "held": 24.65,
+        "board": 26.65,
+        "top": 36.8,
+        "inside": 42.5,
+        "direct": 47.2,
+        "home": 59.8
+      }
+    },
+    "shortcut": {
+      "middle": 66.5,
+      "pulse": false,
+      "contacts": {
+        "accepted": 10,
+        "unchanged": 0
+      },
+      "journeys": 3,
+      "rides": {
+        "LiftTest1": 3,
+        "LiftTest2": 3,
+        "LiftObserver": 1
+      },
+      "samples": {
+        "LiftTest1": 520,
+        "LiftTest2": 520,
+        "LiftObserver": 158
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.10485,
+        "LiftTest2": 0.338073,
+        "LiftObserver": 0.10485
+      },
+      "routes": [
+        "M-02-1798439816749.csv",
+        "M-21-1798439838749.csv",
+        "M-10-1798439851598.csv"
+      ],
+      "seen": {
+        "remote1": {
+          "samples": 999,
+          "max_gap": 0.21034,
+          "p95_gap": 0.130801
+        },
+        "remote2": {
+          "samples": 999,
+          "max_gap": 0.450941,
+          "p95_gap": 0.305782
+        }
+      }
+    },
+    "fault-reserve": {
+      "middle": 66.0,
+      "pulse": false,
+      "contacts": {
+        "accepted": 10,
+        "unchanged": 0
+      },
+      "journeys": 1,
+      "rides": {
+        "LiftTest1": 1,
+        "LiftTest2": 1
+      },
+      "samples": {
+        "LiftTest1": 220,
+        "LiftTest2": 220
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.101346,
+        "LiftTest2": 0.32359
+      },
+      "routes": [
+        "M-02-1798439905963.csv"
+      ],
+      "interrupted_contacts": {
+        "accepted": 0,
+        "unchanged": 0
+      }
+    },
+    "fault-passage": {
+      "middle": 66.0,
+      "pulse": false,
+      "contacts": {
+        "accepted": 0,
+        "unchanged": 0
+      },
+      "journeys": 0,
+      "rides": {},
+      "samples": {},
+      "peak_gaps": {},
+      "routes": [],
+      "interrupted_contacts": {
+        "accepted": 9,
+        "unchanged": 0
+      }
+    },
+    "fault-restart": {
+      "middle": 66.0,
+      "pulse": false,
+      "contacts": {
+        "accepted": 5,
+        "unchanged": 0
+      },
+      "journeys": 3,
+      "rides": {
+        "LiftTest4": 3
+      },
+      "samples": {
+        "LiftTest4": 511
+      },
+      "peak_gaps": {
+        "LiftTest4": 0.059047
+      },
+      "routes": [
+        "M-02-1798440022124.csv",
+        "M-21-1798440035424.csv",
+        "M-10-1798440045623.csv"
+      ]
+    },
+    "mobility-0": {
+      "middle": 66.5,
+      "pulse": false,
+      "contacts": {
+        "accepted": 37,
+        "unchanged": 0
+      },
+      "journeys": 6,
+      "rides": {
+        "LiftTest1": 6
+      },
+      "samples": {
+        "LiftTest1": 1380
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.059047
+      },
+      "routes": [
+        "M-02-1798437755456.csv",
+        "M-20-1798437768855.csv",
+        "M-02-1798437783254.csv",
+        "M-20-1798437796654.csv",
+        "M-02-1798437811054.csv",
+        "M-20-1798437824453.csv"
+      ],
+      "motion": {
+        "samples": 1736,
+        "jumps": {
+          "still": 3,
+          "up": 0,
+          "down": 10
+        },
+        "velocity": {
+          "still": [
+            0.3332,
+            0.3332,
+            0.3332
+          ],
+          "up": [
+            -0.0784,
+            -0.0784,
+            -0.0784,
+            -0.0784,
+            -0.0784,
+            -0.0784,
+            -0.0784,
+            -0.0784,
+            -0.0784,
+            -0.0784
+          ],
+          "down": [
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332
+          ]
+        },
+        "strafe_ranges": [
+          2.3304,
+          2.3804,
+          2.302,
+          2.302
+        ],
+        "server": [
+          {
+            "travel": 2.4,
+            "peak_ping": 0,
+            "above": 0.0,
+            "traverse_passed": true
+          },
+          {
+            "travel": 2.4,
+            "peak_ping": 0,
+            "above": 0.059047,
+            "traverse_passed": true
+          },
+          {
+            "travel": 0.0,
+            "peak_ping": 0,
+            "above": 0.0
+          },
+          {
+            "travel": 0.0,
+            "peak_ping": 0,
+            "above": 1.632579
+          },
+          {
+            "travel": 0.0,
+            "peak_ping": 0,
+            "above": 0.0
+          },
+          {
+            "travel": 0.0,
+            "peak_ping": 0,
+            "above": 1.5679
+          }
+        ]
+      }
+    },
+    "mobility-250": {
+      "middle": 66.5,
+      "pulse": false,
+      "contacts": {
+        "accepted": 34,
+        "unchanged": 4
+      },
+      "journeys": 6,
+      "rides": {
+        "LiftTest1": 6
+      },
+      "samples": {
+        "LiftTest1": 1380
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.059047
+      },
+      "routes": [
+        "M-02-1798437623279.csv",
+        "M-20-1798437636679.csv",
+        "M-02-1798437651079.csv",
+        "M-20-1798437664481.csv",
+        "M-02-1798437678879.csv",
+        "M-20-1798437692278.csv"
+      ],
+      "motion": {
+        "samples": 1736,
+        "jumps": {
+          "still": 3,
+          "up": 3,
+          "down": 10
+        },
+        "velocity": {
+          "still": [
+            0.3332,
+            0.3332,
+            0.3332
+          ],
+          "up": [
+            0.3332,
+            -0.0784,
+            0.3332,
+            -0.0784,
+            -0.0784,
+            0.3332,
+            -0.0784,
+            -0.0784,
+            -0.0784,
+            -0.0784
+          ],
+          "down": [
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332
+          ]
+        },
+        "strafe_ranges": [
+          2.3304,
+          2.3804,
+          2.302,
+          2.302
+        ],
+        "server": [
+          {
+            "travel": 2.4,
+            "peak_ping": 265,
+            "above": 0.0,
+            "traverse_passed": true
+          },
+          {
+            "travel": 2.4,
+            "peak_ping": 254,
+            "above": 0.338073,
+            "traverse_passed": true
+          },
+          {
+            "travel": 0.0,
+            "peak_ping": 255,
+            "above": 0.731937
+          },
+          {
+            "travel": 0.0,
+            "peak_ping": 259,
+            "above": 1.846639
+          },
+          {
+            "travel": 0.0,
+            "peak_ping": 253,
+            "above": 0.770198
+          },
+          {
+            "travel": 0.0,
+            "peak_ping": 263,
+            "above": 1.805258
+          }
+        ]
+      }
+    },
+    "mobility-0-pulse": {
+      "middle": 66.5,
+      "pulse": true,
+      "contacts": {
+        "accepted": 8,
+        "unchanged": 3
+      },
+      "journeys": 6,
+      "rides": {
+        "LiftTest1": 6
+      },
+      "samples": {
+        "LiftTest1": 2352
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.10485
+      },
+      "routes": [
+        "M-02-1798440339988.csv",
+        "M-20-1798440369588.csv",
+        "M-02-1798440383987.csv",
+        "M-20-1798440413589.csv",
+        "M-02-1798440427988.csv",
+        "M-20-1798440457587.csv"
+      ],
+      "motion": {
+        "samples": 2708,
+        "jumps": {
+          "still": 3,
+          "up": 10,
+          "down": 10
+        },
+        "velocity": {
+          "still": [
+            0.3332,
+            0.3332,
+            0.3332
+          ],
+          "up": [
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332
+          ],
+          "down": [
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332
+          ]
+        },
+        "strafe_ranges": [
+          2.3304,
+          2.302,
+          2.302,
+          2.302
+        ],
+        "server": [
+          {
+            "travel": 2.4,
+            "peak_ping": 0,
+            "above": 0.0,
+            "traverse_passed": true
+          },
+          {
+            "travel": 2.4,
+            "peak_ping": 0,
+            "above": 0.059047,
+            "traverse_passed": true
+          },
+          {
+            "travel": 0.0,
+            "peak_ping": 0,
+            "above": 1.23282
+          },
+          {
+            "travel": 0.0,
+            "peak_ping": 0,
+            "above": 1.590276
+          },
+          {
+            "travel": 0.0,
+            "peak_ping": 0,
+            "above": 1.237416
+          },
+          {
+            "travel": 0.0,
+            "peak_ping": 0,
+            "above": 1.570916
+          }
+        ]
+      }
+    },
+    "mobility-250-pulse": {
+      "middle": 66.5,
+      "pulse": true,
+      "contacts": {
+        "accepted": 28,
+        "unchanged": 10
+      },
+      "journeys": 6,
+      "rides": {
+        "LiftTest1": 6
+      },
+      "samples": {
+        "LiftTest1": 2352
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.059047
+      },
+      "routes": [
+        "M-02-1798437887053.csv",
+        "M-20-1798437916652.csv",
+        "M-02-1798437931053.csv",
+        "M-20-1798437960652.csv",
+        "M-02-1798437975052.csv",
+        "M-20-1798438004652.csv"
+      ],
+      "motion": {
+        "samples": 2708,
+        "jumps": {
+          "still": 3,
+          "up": 10,
+          "down": 10
+        },
+        "velocity": {
+          "still": [
+            0.3332,
+            0.3332,
+            0.3332
+          ],
+          "up": [
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332
+          ],
+          "down": [
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332,
+            0.3332
+          ]
+        },
+        "strafe_ranges": [
+          2.252,
+          2.3804,
+          2.302,
+          2.302
+        ],
+        "server": [
+          {
+            "travel": 2.4,
+            "peak_ping": 255,
+            "above": 0.0,
+            "traverse_passed": true
+          },
+          {
+            "travel": 2.4,
+            "peak_ping": 268,
+            "above": 0.32359,
+            "traverse_passed": true
+          },
+          {
+            "travel": 0.0,
+            "peak_ping": 250,
+            "above": 1.210398
+          },
+          {
+            "travel": 0.0,
+            "peak_ping": 246,
+            "above": 1.827118
+          },
+          {
+            "travel": 0.0,
+            "peak_ping": 251,
+            "above": 1.236488
+          },
+          {
+            "travel": 0.0,
+            "peak_ping": 259,
+            "above": 1.759455
+          }
+        ]
+      }
+    },
+    "delivery-half": {
+      "middle": 66.5,
+      "pulse": false,
+      "contacts": {
+        "accepted": 17,
+        "unchanged": 43
+      },
+      "journeys": 9,
+      "rides": {
+        "LiftTest1": 9,
+        "LiftTest2": 9
+      },
+      "samples": {
+        "LiftTest1": 1462,
+        "LiftTest2": 1462
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.10485,
+        "LiftTest2": 0.338073
+      },
+      "routes": [
+        "M-02-1798440612509.csv",
+        "M-12-1798440626908.csv",
+        "M-20-1798440636311.csv",
+        "M-10-1798440650909.csv",
+        "M-02-1798440661209.csv",
+        "M-21-1798440679709.csv",
+        "M-12-1798440689109.csv",
+        "M-20-1798440698708.csv",
+        "M-01-1798440718208.csv"
+      ],
+      "delivery": {
+        "calls": [
+          94,
+          81,
+          95,
+          82
+        ],
+        "samples": 243,
+        "recipient": "LiftTest1",
+        "age": 2304
+      }
+    },
+    "delivery-integer": {
+      "middle": 66.0,
+      "pulse": false,
+      "contacts": {
+        "accepted": 15,
+        "unchanged": 88
+      },
+      "journeys": 9,
+      "rides": {
+        "LiftTest1": 9,
+        "LiftTest2": 9
+      },
+      "samples": {
+        "LiftTest1": 1411,
+        "LiftTest2": 1411
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.10485,
+        "LiftTest2": 0.338073
+      },
+      "routes": [
+        "M-02-1798440774877.csv",
+        "M-12-1798440788027.csv",
+        "M-20-1798440797426.csv",
+        "M-10-1798440812827.csv",
+        "M-02-1798440821926.csv",
+        "M-21-1798440840426.csv",
+        "M-12-1798440850626.csv",
+        "M-20-1798440859976.csv",
+        "M-01-1798440879475.csv"
+      ],
+      "delivery": {
+        "calls": [
+          69,
+          81,
+          70,
+          82
+        ],
+        "samples": 236,
+        "recipient": "LiftTest1",
+        "age": 2256
+      }
+    },
+    "delivery-half-pulse": {
+      "middle": 66.5,
+      "pulse": true,
+      "contacts": {
+        "accepted": 17,
+        "unchanged": 0
+      },
+      "journeys": 9,
+      "rides": {
+        "LiftTest1": 9,
+        "LiftTest2": 9
+      },
+      "samples": {
+        "LiftTest1": 2434,
+        "LiftTest2": 2434
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.10485,
+        "LiftTest2": 0.338073
+      },
+      "routes": [
+        "M-02-1798440930714.csv",
+        "M-12-1798440954113.csv",
+        "M-20-1798440970763.csv",
+        "M-10-1798440985363.csv",
+        "M-02-1798440995663.csv",
+        "M-21-1798441030364.csv",
+        "M-12-1798441040014.csv",
+        "M-20-1798441056613.csv",
+        "M-01-1798441076113.csv"
+      ],
+      "delivery": {
+        "calls": [
+          274,
+          81,
+          275,
+          82
+        ],
+        "samples": 399,
+        "recipient": "LiftTest1",
+        "age": 3274
+      }
+    },
+    "delivery-integer-pulse": {
+      "middle": 66.0,
+      "pulse": true,
+      "contacts": {
+        "accepted": 15,
+        "unchanged": 0
+      },
+      "journeys": 9,
+      "rides": {
+        "LiftTest1": 9,
+        "LiftTest2": 9
+      },
+      "samples": {
+        "LiftTest1": 2383,
+        "LiftTest2": 2383
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.10135,
+        "LiftTest2": 0.338073
+      },
+      "routes": [
+        "M-02-1798441140269.csv",
+        "M-12-1798441160619.csv",
+        "M-20-1798441178818.csv",
+        "M-10-1798441194217.csv",
+        "M-02-1798441203268.csv",
+        "M-21-1798441237968.csv",
+        "M-12-1798441248217.csv",
+        "M-20-1798441266418.csv",
+        "M-01-1798441285918.csv"
+      ],
+      "delivery": {
+        "calls": [
+          213,
+          81,
+          214,
+          82
+        ],
+        "samples": 395,
+        "recipient": "LiftTest1",
+        "age": 3223
+      }
+    },
+    "together": {
+      "middle": 66.5,
+      "pulse": false,
+      "contacts": {
+        "accepted": 6,
+        "unchanged": 0
+      },
+      "journeys": 3,
+      "rides": {
+        "LiftTest2": 3
+      },
+      "samples": {
+        "LiftTest2": 520
+      },
+      "peak_gaps": {
+        "LiftTest2": 0.334574
+      },
+      "routes": [
+        "M-02-1798440532380.csv",
+        "M-12-1798440546779.csv",
+        "M-20-1798440556379.csv"
+      ],
+      "other_bays": [
+        "F-0-1798440532382.csv",
+        "E-0-1798440532083.csv",
+        "F-1-1798440556379.csv",
+        "E-1-1798440556081.csv"
+      ]
+    },
+    "perimeter-0": {
+      "middle": 66.5,
+      "pulse": false,
+      "contacts": {
+        "accepted": 26,
+        "unchanged": 0
+      },
+      "journeys": 2,
+      "rides": {
+        "LiftTest1": 2
+      },
+      "samples": {
+        "LiftTest1": 460
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.101346
+      },
+      "routes": [
+        "M-02-1798441365655.csv",
+        "M-20-1798441379005.csv"
+      ],
+      "loops": [
+        {
+          "order": "01230",
+          "visits": [
+            0,
+            36,
+            75,
+            116,
+            155
+          ],
+          "laps": 1,
+          "requested": 1,
+          "distance": 9.58,
+          "jumps": 0,
+          "attempts": 4,
+          "peak_ping": 2
+        },
+        {
+          "order": "01230",
+          "visits": [
+            0,
+            42,
+            83,
+            121,
+            162
+          ],
+          "laps": 1,
+          "requested": 1,
+          "distance": 9.6,
+          "jumps": 4,
+          "attempts": 4,
+          "peak_ping": 0
+        }
+      ],
+      "clearance": [
+        {
+          "peak": 0.0,
+          "low": -0.059047,
+          "above_08": 0
+        },
+        {
+          "peak": 1.29331,
+          "low": 0.0,
+          "above_08": 4
+        }
+      ]
+    },
+    "perimeter-250": {
+      "middle": 66.5,
+      "pulse": false,
+      "contacts": {
+        "accepted": 17,
+        "unchanged": 1
+      },
+      "journeys": 2,
+      "rides": {
+        "LiftTest1": 2
+      },
+      "samples": {
+        "LiftTest1": 460
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.059047
+      },
+      "routes": [
+        "M-02-1798441462738.csv",
+        "M-20-1798441476087.csv"
+      ],
+      "loops": [
+        {
+          "order": "01230",
+          "visits": [
+            0,
+            36,
+            79,
+            119,
+            159
+          ],
+          "laps": 1,
+          "requested": 1,
+          "distance": 9.58,
+          "jumps": 1,
+          "attempts": 4,
+          "peak_ping": 260
+        },
+        {
+          "order": "01230",
+          "visits": [
+            0,
+            46,
+            85,
+            126,
+            165
+          ],
+          "laps": 1,
+          "requested": 1,
+          "distance": 9.6,
+          "jumps": 4,
+          "attempts": 4,
+          "peak_ping": 254
+        }
+      ],
+      "clearance": [
+        {
+          "peak": 0.95074,
+          "low": -0.338073,
+          "above_08": 1
+        },
+        {
+          "peak": 1.338638,
+          "low": 0.0,
+          "above_08": 4
+        }
+      ]
+    },
+    "perimeter-0-pulse": {
+      "middle": 66.5,
+      "pulse": true,
+      "contacts": {
+        "accepted": 35,
+        "unchanged": 2
+      },
+      "journeys": 2,
+      "rides": {
+        "LiftTest1": 2
+      },
+      "samples": {
+        "LiftTest1": 784
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.096945
+      },
+      "routes": [
+        "M-02-1798441538645.csv",
+        "M-20-1798441568194.csv"
+      ],
+      "loops": [
+        {
+          "order": "0123012301230",
+          "visits": [
+            0,
+            29,
+            70,
+            110,
+            150,
+            191,
+            229,
+            269,
+            311,
+            348,
+            391,
+            431,
+            469
+          ],
+          "laps": 3,
+          "requested": 3,
+          "distance": 28.78,
+          "jumps": 12,
+          "attempts": 12,
+          "peak_ping": 1
+        },
+        {
+          "order": "01230",
+          "visits": [
+            0,
+            43,
+            82,
+            122,
+            162
+          ],
+          "laps": 1,
+          "requested": 1,
+          "distance": 9.6,
+          "jumps": 4,
+          "attempts": 4,
+          "peak_ping": 0
+        }
+      ],
+      "clearance": [
+        {
+          "peak": 1.252203,
+          "low": -0.06268,
+          "above_08": 12
+        },
+        {
+          "peak": 1.290294,
+          "low": 0.0,
+          "above_08": 4
+        }
+      ]
+    },
+    "perimeter-250-pulse": {
+      "middle": 66.5,
+      "pulse": true,
+      "contacts": {
+        "accepted": 41,
+        "unchanged": 16
+      },
+      "journeys": 2,
+      "rides": {
+        "LiftTest1": 2
+      },
+      "samples": {
+        "LiftTest1": 784
+      },
+      "peak_gaps": {
+        "LiftTest1": 0.093734
+      },
+      "routes": [
+        "M-02-1798441628863.csv",
+        "M-20-1798441658413.csv"
+      ],
+      "loops": [
+        {
+          "order": "0123012301230",
+          "visits": [
+            0,
+            32,
+            79,
+            118,
+            153,
+            193,
+            233,
+            273,
+            313,
+            352,
+            393,
+            433,
+            472
+          ],
+          "laps": 3,
+          "requested": 3,
+          "distance": 28.78,
+          "jumps": 12,
+          "attempts": 12,
+          "peak_ping": 278
+        },
+        {
+          "order": "01230",
+          "visits": [
+            0,
+            45,
+            85,
+            125,
+            165
+          ],
+          "laps": 1,
+          "requested": 1,
+          "distance": 9.6,
+          "jumps": 4,
+          "attempts": 4,
+          "peak_ping": 262
+        }
+      ],
+      "clearance": [
+        {
+          "peak": 1.248265,
+          "low": -0.121423,
+          "above_08": 12
+        },
+        {
+          "peak": 1.31403,
+          "low": 0.0,
+          "above_08": 4
+        }
+      ]
+    }
+  },
+  "primary": {
+    "journeys": 54,
+    "rides": 108,
+    "samples": 23336,
+    "peak_gaps": {
+      "LiftTest1": 0.10485,
+      "LiftTest2": 0.338073
+    }
+  }
+}

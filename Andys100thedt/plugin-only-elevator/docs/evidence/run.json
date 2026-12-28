@@ -1,0 +1,533 @@
+{
+  "time_utc": "2026-12-27T20:04:11.055945+00:00",
+  "plugin_sha256": "7a9d98ae988d80ee17ee9978a14d6acd06fe3f46cd7549f2a9b47309d460f32c",
+  "pack_sha1": "7221343ed541399707981260e8cd88e19cb0f01b",
+  "client_sha1": "2dc72797acbc1b63fc16a11c4ac393605f453754",
+  "paper_sha256": "bf1dcf627364f8a631ab15250d240eb5a8e89faaac523b391e1c61367fce9ff1",
+  "asset_index_sha1": "3c3870c9175c45348c8549855958e59e674a80d3",
+  "libraries_verified": 66,
+  "protocol": 776,
+  "mc": "26.2",
+  "scenery": "243",
+  "checks": [
+    "five_parallel_shafts",
+    "hold_obstructed",
+    "reopen_on_crossing",
+    "pre_departure_cut",
+    "coalesced_call",
+    "power_loss_lands_and_cancels_queue",
+    "one_return_after_dwell",
+    "detach_restores_attributes",
+    "mid_trip_quit",
+    "breaker_respects_closed_supply",
+    "valve_respects_open_breaker",
+    "restart_preserves_landing_and_power"
+  ],
+  "runs": {
+    "stock": {
+      "time": "2026-12-27T20:04:11.055945+00:00",
+      "trips": 42,
+      "clients": [
+        {
+          "name": "LiftTest1",
+          "main": "net.minecraft.client.main.Main",
+          "resources": "vanilla, server/00000000/1cd306cd-ce30-4a3b-aca2-f3f03f886dfa"
+        },
+        {
+          "name": "LiftTest2",
+          "main": "net.minecraft.client.main.Main",
+          "resources": "vanilla, server/00000000/1cd306cd-ce30-4a3b-aca2-f3f03f886dfa"
+        }
+      ],
+      "extra_rtt_ms": 0
+    },
+    "stock-120ms": {
+      "time": "2026-12-27T20:14:21.685641+00:00",
+      "trips": 14,
+      "clients": [
+        {
+          "name": "LiftTest1",
+          "main": "net.minecraft.client.main.Main",
+          "resources": "vanilla, server/00000000/1cd306cd-ce30-4a3b-aca2-f3f03f886dfa"
+        },
+        {
+          "name": "LiftTest2",
+          "main": "net.minecraft.client.main.Main",
+          "resources": "vanilla, server/00000000/1cd306cd-ce30-4a3b-aca2-f3f03f886dfa"
+        }
+      ],
+      "extra_rtt_ms": 120
+    },
+    "stock-250ms": {
+      "time": "2026-12-27T20:16:58.693216+00:00",
+      "trips": 14,
+      "clients": [
+        {
+          "name": "LiftTest1",
+          "main": "net.minecraft.client.main.Main",
+          "resources": "vanilla, server/00000000/1cd306cd-ce30-4a3b-aca2-f3f03f886dfa"
+        },
+        {
+          "name": "LiftTest2",
+          "main": "net.minecraft.client.main.Main",
+          "resources": "vanilla, server/00000000/1cd306cd-ce30-4a3b-aca2-f3f03f886dfa"
+        }
+      ],
+      "extra_rtt_ms": 250
+    },
+    "mixed": {
+      "time": "2026-12-27T20:11:45.565463+00:00",
+      "trips": 14,
+      "clients": [
+        {
+          "name": "LiftTest1",
+          "main": "net.minecraft.client.main.Main",
+          "resources": "vanilla, server/00000000/1cd306cd-ce30-4a3b-aca2-f3f03f886dfa"
+        },
+        {
+          "name": "LiftTest2",
+          "main": "net.minecraft.client.main.Main",
+          "resources": "vanilla"
+        }
+      ],
+      "extra_rtt_ms": 0
+    }
+  },
+  "input_trials": {
+    "taps": {
+      "IDLE": {
+        "dx": [
+          0.59313,
+          0.59313,
+          0.59313,
+          0.59313,
+          0.59313,
+          0.59313
+        ],
+        "jumps": 6
+      },
+      "NORMAL": {
+        "dx": [
+          0.56447,
+          0.0,
+          0.0,
+          0.29084,
+          0.73435,
+          0.11284
+        ],
+        "jumps": 1
+      },
+      "SLOW": {
+        "dx": [
+          0.0,
+          0.0,
+          0.0,
+          0.03623,
+          0.46283,
+          0.56801
+        ],
+        "jumps": 2
+      },
+      "PULSE": {
+        "dx": [
+          0.23058,
+          0.23058,
+          0.27418,
+          0.23058,
+          0.23058,
+          0.23058
+        ],
+        "jumps": 6
+      }
+    },
+    "held": {
+      "IDLE": {
+        "dx": [
+          1.72315,
+          1.72315,
+          1.72315,
+          1.72315,
+          1.72315,
+          1.72315
+        ],
+        "jumps": 6
+      },
+      "NORMAL": {
+        "dx": [
+          0.0,
+          1.53311,
+          1.53764,
+          1.25312,
+          0.93666,
+          1.10603
+        ],
+        "jumps": 3
+      },
+      "SLOW": {
+        "dx": [
+          0.0,
+          1.70983,
+          1.82405,
+          1.49517,
+          1.16105,
+          1.63668
+        ],
+        "jumps": 1
+      },
+      "PULSE": {
+        "dx": [
+          0.35372,
+          0.11407,
+          0.35372,
+          0.36021,
+          0.88933,
+          0.21207
+        ],
+        "jumps": 6
+      }
+    }
+  },
+  "side_view": {
+    "side0": [
+      {
+        "speed": "NORMAL",
+        "start": 0,
+        "observations": "side0up.csv",
+        "samples": 62,
+        "first_to_deck": {
+          "p95": 0.076957,
+          "max": 0.096342
+        },
+        "second_to_deck": {
+          "p95": 0.076957,
+          "max": 0.096342
+        },
+        "between_feet": {
+          "p95": 0.000739,
+          "max": 0.003329
+        }
+      },
+      {
+        "speed": "NORMAL",
+        "start": 1,
+        "observations": "side0down.csv",
+        "samples": 91,
+        "first_to_deck": {
+          "p95": 0.268674,
+          "max": 0.282867
+        },
+        "second_to_deck": {
+          "p95": 0.268674,
+          "max": 0.282867
+        },
+        "between_feet": {
+          "p95": 0.0,
+          "max": 0.0
+        }
+      },
+      {
+        "speed": "SLOW",
+        "start": 0,
+        "observations": "side0slowup.csv",
+        "samples": 122,
+        "first_to_deck": {
+          "p95": 0.046841,
+          "max": 0.050101
+        },
+        "second_to_deck": {
+          "p95": 0.046774,
+          "max": 0.047135
+        },
+        "between_feet": {
+          "p95": 0.040467,
+          "max": 0.050269
+        }
+      },
+      {
+        "speed": "SLOW",
+        "start": 1,
+        "observations": "side0slowdown.csv",
+        "samples": 120,
+        "first_to_deck": {
+          "p95": 0.187187,
+          "max": 0.188193
+        },
+        "second_to_deck": {
+          "p95": 0.187187,
+          "max": 0.188193
+        },
+        "between_feet": {
+          "p95": 0.0,
+          "max": 0.0
+        }
+      },
+      {
+        "speed": "PULSE",
+        "start": 0,
+        "observations": "side0pulseup.csv",
+        "samples": 178,
+        "first_to_deck": {
+          "p95": 0.000256,
+          "max": 0.101201
+        },
+        "second_to_deck": {
+          "p95": 0.000256,
+          "max": 0.101201
+        },
+        "between_feet": {
+          "p95": 0.0,
+          "max": 0.0
+        }
+      },
+      {
+        "speed": "PULSE",
+        "start": 1,
+        "observations": "side0pulsedown.csv",
+        "samples": 119,
+        "first_to_deck": {
+          "p95": 0.206151,
+          "max": 0.224889
+        },
+        "second_to_deck": {
+          "p95": 0.206151,
+          "max": 0.224889
+        },
+        "between_feet": {
+          "p95": 0.0,
+          "max": 0.0
+        }
+      }
+    ],
+    "side250": [
+      {
+        "speed": "NORMAL",
+        "start": 0,
+        "observations": "side250up.csv",
+        "samples": 61,
+        "first_to_deck": {
+          "p95": 0.127018,
+          "max": 0.134389
+        },
+        "second_to_deck": {
+          "p95": 0.701252,
+          "max": 0.723143
+        },
+        "between_feet": {
+          "p95": 0.576486,
+          "max": 0.612292
+        }
+      },
+      {
+        "speed": "NORMAL",
+        "start": 1,
+        "observations": "side250down.csv",
+        "samples": 91,
+        "first_to_deck": {
+          "p95": 0.292715,
+          "max": 0.341465
+        },
+        "second_to_deck": {
+          "p95": 0.582936,
+          "max": 0.63052
+        },
+        "between_feet": {
+          "p95": 0.347403,
+          "max": 0.384539
+        }
+      },
+      {
+        "speed": "SLOW",
+        "start": 0,
+        "observations": "side250slowup.csv",
+        "samples": 122,
+        "first_to_deck": {
+          "p95": 0.043246,
+          "max": 0.093145
+        },
+        "second_to_deck": {
+          "p95": 0.263145,
+          "max": 0.28991
+        },
+        "between_feet": {
+          "p95": 0.252382,
+          "max": 0.286927
+        }
+      },
+      {
+        "speed": "SLOW",
+        "start": 1,
+        "observations": "side250slowdown.csv",
+        "samples": 119,
+        "first_to_deck": {
+          "p95": 0.20329,
+          "max": 0.214774
+        },
+        "second_to_deck": {
+          "p95": 0.423781,
+          "max": 0.427631
+        },
+        "between_feet": {
+          "p95": 0.249081,
+          "max": 0.259676
+        }
+      },
+      {
+        "speed": "PULSE",
+        "start": 0,
+        "observations": "side250pulseup.csv",
+        "samples": 178,
+        "first_to_deck": {
+          "p95": 0.000241,
+          "max": 0.000854
+        },
+        "second_to_deck": {
+          "p95": 0.140317,
+          "max": 0.149297
+        },
+        "between_feet": {
+          "p95": 0.140386,
+          "max": 0.149247
+        }
+      },
+      {
+        "speed": "PULSE",
+        "start": 1,
+        "observations": "side250pulsedown.csv",
+        "samples": 119,
+        "first_to_deck": {
+          "p95": 0.203056,
+          "max": 0.20942
+        },
+        "second_to_deck": {
+          "p95": 0.445826,
+          "max": 0.455468
+        },
+        "between_feet": {
+          "p95": 0.247033,
+          "max": 0.257611
+        }
+      }
+    ]
+  },
+  "drop": [
+    {
+      "inside": "LiftTest1",
+      "outside": "LiftTest2",
+      "speed": "NORMAL",
+      "tick_before_release": 23,
+      "trace": "E-0-1798402813173.csv",
+      "min_y_above_lift": 66.89513,
+      "control_damage": 1.0
+    },
+    {
+      "inside": "LiftTest2",
+      "outside": "LiftTest1",
+      "speed": "NORMAL",
+      "tick_before_release": 23,
+      "trace": "E-0-1798402821472.csv",
+      "min_y_above_lift": 66.829,
+      "control_damage": 1.0
+    },
+    {
+      "inside": "LiftTest1",
+      "outside": "LiftTest2",
+      "speed": "SLOW",
+      "tick_before_release": 43,
+      "trace": "E-0-1798402829822.csv",
+      "min_y_above_lift": 66.15682,
+      "control_damage": 1.0
+    },
+    {
+      "inside": "LiftTest2",
+      "outside": "LiftTest1",
+      "speed": "SLOW",
+      "tick_before_release": 43,
+      "trace": "E-0-1798402841172.csv",
+      "min_y_above_lift": 66.15682,
+      "control_damage": 1.0
+    },
+    {
+      "inside": "LiftTest1",
+      "outside": "LiftTest2",
+      "speed": "PULSE",
+      "tick_before_release": 64,
+      "trace": "E-0-1798402852521.csv",
+      "min_y_above_lift": 65.82711,
+      "control_damage": 1.0
+    },
+    {
+      "inside": "LiftTest2",
+      "outside": "LiftTest1",
+      "speed": "PULSE",
+      "tick_before_release": 64,
+      "trace": "E-0-1798402866871.csv",
+      "min_y_above_lift": 65.82711,
+      "control_damage": 1.0
+    }
+  ],
+  "route": {
+    "samples": 1415,
+    "ticks": 1415,
+    "max_horizontal": 0.235652,
+    "max_vertical": 0.230527,
+    "longest_step": 2
+  },
+  "recovery": {
+    "reset": [
+      "B-0-1798404477092",
+      "D-0-1798404477102"
+    ],
+    "emergency": "E-0-1798404480340",
+    "interrupted": "E-0-1798404485389",
+    "restored": {
+      "phase": "OPEN",
+      "floor": "0",
+      "power": "false",
+      "gates": "false,true",
+      "pending": "false",
+      "blocked": "false",
+      "t": "0",
+      "breaker": "true",
+      "valve": "false",
+      "speed": "NORMAL"
+    },
+    "base_cells": 9
+  },
+  "freight": {
+    "legs": 13,
+    "clients": [
+      {
+        "name": "LiftTest1",
+        "main": "net.minecraft.client.main.Main",
+        "resources": "vanilla, server/00000000/1cd306cd-ce30-4a3b-aca2-f3f03f886dfa"
+      },
+      {
+        "name": "LiftTest2",
+        "main": "net.minecraft.client.main.Main",
+        "resources": "vanilla, server/00000000/1cd306cd-ce30-4a3b-aca2-f3f03f886dfa"
+      },
+      {
+        "name": "LiftTest4",
+        "main": "net.minecraft.client.main.Main",
+        "resources": "vanilla"
+      },
+      {
+        "name": "LiftTest5",
+        "main": "net.minecraft.client.main.Main",
+        "resources": "vanilla, server/00000000/1cd306cd-ce30-4a3b-aca2-f3f03f886dfa"
+      }
+    ],
+    "recipient": "LiftTest1",
+    "item_samples": 313,
+    "client2_delay_ms": 250
+  },
+  "traces_sha256": "d2535dcbb8e799cd1dda105c97960ac370771d5bda8cca30869fa218dfbd8cac",
+  "pilots_sha256": "f4cf5656673d41ebf275a5037a4ea773cb52e2fd03d1416e6ca78e0b79329543",
+  "support_sha256": "86fc0b79dfa4711b274b9a6e254fc92832f9b6d41d1ac50cae4ab9e603a3a51c",
+  "precision_sha256": "4e9721beae57f37adbe25c31327aaf447aafe6ec1d7168487bb5d57195502e66",
+  "gantry": {
+    "gantry_sha256": "6fbccb4c3af8e9cc8d267e32557e57907fb3c2df0e5c77e5e07fba9f75e3c15a",
+    "pilot_sha256": "512472ae3fcfa2be0ec19fa2f820b95d253aa846444c928dd108db2cd16c7437",
+    "traces_sha256": "88640fb030a2a62a4d14e572a7b2ba65648cfdca9aec468c95b63f0fbe676b52"
+  }
+}

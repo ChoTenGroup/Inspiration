@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>西廊的呼梯钮 · 三站卷扬台</title>
+<style>
+:root{
+ --paper:#f5f4ec;--ink:#172e2a;--dim:#51625b;--rule:#c5cfc4;--panel:#e6ebe2;--faint:#d6e0d4;
+ --lift:#006655;--late:#a43b1d;--other:#6456a4;--shadow:#88a097;--gold:#ab6b09;
+}
+@media(prefers-color-scheme:dark){
+ :root{--paper:#121e1e;--ink:#f3f2e7;--dim:#b3beb5;--rule:#40534a;--panel:#203230;--faint:#344a43;
+ --lift:#65dec6;--late:#ff9674;--other:#c4b4ff;--shadow:#719085;--gold:#ffbf59}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1090px;margin:auto;padding:22px clamp(14px,4vw,48px)}
+a{color:var(--lift);text-underline-offset:.2em}
+nav,header,section,.bar,.opts,.keys,.facts,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav,header,.line{justify-content:space-between}
+nav,small,footer,figcaption,.dim{font-size:13px;color:var(--dim)}
+nav{padding-bottom:12px;border-bottom:1px solid var(--rule)}
+h1,h2,p,figure{margin:0}
+header{margin:16px 0}
+h1{font-size:clamp(23px,3.8vw,33px);letter-spacing:.025em;line-height:1.28;margin-bottom:6px}
+h2{font-size:19px}
+label,button,select{font:inherit}
+button,select{background:var(--paper);color:var(--ink);border:1px solid var(--shadow);border-radius:5px;padding:6px 12px;min-height:36px}
+button:enabled,select,input{cursor:pointer}
+button:enabled:hover{border-color:var(--lift);color:var(--lift)}
+button.primary,button.primary:enabled:hover{background:var(--lift);color:var(--paper);border-color:var(--lift)}
+button:disabled,input:disabled{opacity:.55;cursor:default}
+.opts label{display:grid;gap:3px;font-size:13px;color:var(--dim)}
+.opts select{font-size:15px;min-width:110px}
+.panel{padding:16px 20px;background:var(--panel);border-radius:8px;display:grid;grid-template-columns:1fr minmax(210px,32%);gap:10px 24px}
+.line{gap:4px}
+output,strong,b,code,.num{font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;margin:5px 0 0;min-width:0;accent-color:var(--lift);height:24px}
+.keys{gap:7px;margin:6px 0}
+.keys button{font-size:13px;min-height:32px;padding:4px 10px}
+#callout{border-left:2px solid var(--shadow);padding-left:20px;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+#path{font-size:clamp(20px,3vw,27px);font-weight:600;line-height:1.45;color:var(--lift)}
+#path.late{color:var(--late)}
+#desc{margin-top:5px;font-size:14px}
+#westWait{font-size:15px;margin-top:3px;font-weight:600}
+#chart{width:100%;height:288px;display:block;touch-action:pan-y}
+svg text{font:13px system-ui,"Microsoft YaHei",sans-serif;fill:var(--dim);font-variant-numeric:tabular-nums}
+svg .highlight{fill:var(--ink);font-weight:600}
+svg .request{fill:var(--late)}
+figure{margin:12px 0}
+figcaption{display:flex;gap:8px 18px;flex-wrap:wrap;align-items:center}
+figcaption span{display:inline-flex;align-items:center;gap:7px}
+i{display:inline-block;width:19px;border-top:3px solid var(--lift)}
+i.plan{border-top:2px dashed var(--shadow)}
+i.west{width:9px;height:9px;transform:rotate(45deg);background:var(--late);border:none}
+i.stay{width:16px;height:10px;background:var(--faint);border:none}
+.bar{margin:14px 0 10px}
+.bar label{flex:1;min-width:150px;display:grid;gap:0}
+.bar input{margin:0}
+.bar output{font-size:13px}
+.facts{align-items:flex-start;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;border-block:1px solid var(--rule);padding:11px 0}
+.facts b{display:block;font-size:17px;font-weight:600}
+#details{padding:10px 0 15px}
+footer{padding-top:10px;border-top:1px solid var(--rule)}
+#source{overflow-wrap:anywhere}
+:focus-visible{outline:2px solid var(--other);outline-offset:3px}
+@media(max-width:780px){
+ .panel{grid-template-columns:1fr;padding:12px 14px}
+ #callout{padding-left:12px}
+ .facts{grid-template-columns:1fr 1fr}
+ .opts{gap:8px}
+ .opts select{min-width:0}
+}
+@media(max-width:540px){
+ main{padding-block:14px}
+ .opts{width:100%;display:grid;grid-template-columns:1fr 1fr}
+ .opts label:first-child{grid-column:span 2}
+ .bar{gap:8px}
+ .bar label{flex-basis:100%;order:-1}
+ .keys button,button,select{min-height:42px}
+ #chart{height:245px}
+ figure{margin-block:8px}
+ nav{gap:5px 12px}
+ nav span{display:none}
+}
+</style>
+<main>
+<nav><a href="multistop.md">三站卷扬台</a><span>第三卷扬试验间　 /　 M</span><a href="crossing.html">F 台下通行 ↗</a></nav>
+<header>
+ <div><h1>西廊的呼梯钮</h1><p class="dim">早一刻，顺路接你。晚一刻，送完人再回来。</p></div>
+ <div class="opts">
+  <label>原行程<select id="from"><option value="0">0 → 2　上桥</option><option value="2">2 → 0　下楼</option></select></label>
+  <label>中层停靠高度<select id="height"><option>66.5</option><option>66</option></select></label>
+  <label>上行节奏<select id="mode"><option value="">常速</option><option value="p">间歇</option></select></label>
+ </div>
+</header>
+<div class="panel">
+ <div>
+  <div class="line"><label for="call"><b>发车后呼叫西廊</b></label><output id="time" for="call"></output></div>
+  <input id="call" type="range" min="0" max="211" value="94">
+  <div class="keys">
+   <button id="early">最后能插站</button><button id="late">再晚一刻</button><button id="direct">无人呼梯</button>
+  </div>
+  <small id="recorded"></small>
+ </div>
+ <div id="callout" aria-live="polite">
+  <h2 id="path"></h2><p id="westWait"></p><p id="desc"></p>
+ </div>
+</div>
+<figure>
+ <svg id="chart" role="img" aria-label="台面高度与发车后时间的关系"></svg>
+ <figcaption>
+  <span><i></i>按呼叫顺序运行</span><span><i class="plan"></i>原定直达</span>
+  <span><i class="west"></i>呼叫时刻</span><span><i class="stay"></i>停站及闭锁</span>
+ </figcaption>
+</figure>
+<div class="bar">
+ <button class="primary" id="play">播放</button>
+ <button id="step">下一刻</button>
+ <button id="dock">到站</button>
+ <label for="tick"><span class="line"><small>检查行程</small><output id="clock" for="tick"></output></span>
+ <input id="tick" type="range" min="0" max="1" value="0"></label>
+</div>
+<div class="facts">
+ <div><small>台面高度</small><b id="deck"></b></div>
+ <div><small>承重层 / 预备层</small><b id="rows"></b></div>
+ <div><small>当前层门</small><b id="gate"></b></div>
+ <div><small>台下通道</small><b id="cross"></b></div>
+</div>
+<p id="details"></p>
+<footer>
+<p id="source"></p>
+<p>两名原版乘客，第二人额外增加 250 ms 往返延迟。临界两刻使用对应的载货实测，木桶为间隔采样。其余时刻用直达记录推算。中途开门 140 刻，闭锁复查 10 刻，假定没有人挡门。等待期间没有乘客采样。按每秒 20 刻换算，发车时为 0，执行完第 1 刻显示 CSV 的第 0 行数据。</p>
+<p><a href="evidence/multi.zip">逐刻 CSV 与控制台记录</a>　·　<a href="evidence/multi.json">测量汇总</a>　·　<a href="replay.html">五台对照</a></p>
+</footer>
+</main>
+<script src="evidence/schedule.js"></script>
+<script src="stops.js"></script>
+</html>

@@ -1,0 +1,10 @@
+name: LiftLab
+main: top.choten.inspiration.lift.LiftLab
+version: '${version}'
+api-version: '26.2'
+description: A dedicated, loopback-only Level 3 lift test hall
+commands:
+  lift:
+    description: 参观卷扬试验间
+    usage: /lift
+    aliases: [llab]

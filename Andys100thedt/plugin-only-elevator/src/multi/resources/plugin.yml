@@ -1,0 +1,10 @@
+name: MultiStopLab
+main: top.choten.inspiration.multi.MultiStopLab
+version: '0.3.0'
+api-version: '26.2'
+depend: [LiftLab]
+description: Optional direct, intermediate and half-block landing experiment
+commands:
+  multilift:
+    description: 三站升降机试验
+    usage: /multilift [0|1|2|west|east|call <0|1|2>|ride [0|1|2]|status]
